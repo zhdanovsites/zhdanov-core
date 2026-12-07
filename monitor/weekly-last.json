@@ -11,7 +11,7 @@
   "site": 94,
   "geo": 100,
   "law": 75,
-  "top": "⚖️ Не указано, кто продавец"
+  "top": "⚖️ Явных юридических рисков на главной не видно"
  },
  "https://zhdanovbooks.pages.dev/": {
   "total": 52,
@@ -63,18 +63,18 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://tutti-spb.pages.dev/": {
-  "total": 53,
-  "site": 37,
+  "total": 62,
+  "site": 52,
   "geo": 92,
   "law": 50,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://belfood.pages.dev/": {
-  "total": 79,
-  "site": 72,
-  "geo": 100,
+  "total": 47,
+  "site": 54,
+  "geo": 15,
   "law": 75,
-  "top": "🔴 Сайт может не открыться у части людей в России"
+  "top": "🔴 Сайт закрыт от поисковиков"
  },
  "https://thefaces.pages.dev/ru/": {
   "total": 64,
@@ -105,10 +105,10 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://stickers-ayp.pages.dev/": {
-  "total": 34,
-  "site": 29,
-  "geo": 38,
-  "law": 50,
+  "total": 54,
+  "site": 54,
+  "geo": 42,
+  "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://vozduh-cakes.pages.dev/": {
@@ -196,11 +196,11 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://finbar-new.pages.dev/": {
-  "total": 46,
-  "site": 58,
-  "geo": 15,
-  "law": 50,
-  "top": "🔴 Сайт закрыт от поисковиков"
+  "total": 100,
+  "site": 100,
+  "geo": null,
+  "law": 100,
+  "top": ""
  },
  "https://zarubin-tours.pages.dev/": {
   "total": 61,
