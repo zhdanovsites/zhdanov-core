@@ -1,17 +1,17 @@
 {
  "https://zhdanovsites.com/": {
-  "total": 67,
-  "site": 60,
+  "total": 80,
+  "site": 76,
   "geo": 92,
-  "law": 50,
+  "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://zhdanovsites.com/en/": {
-  "total": 85,
-  "site": 84,
+  "total": 91,
+  "site": 94,
   "geo": 92,
   "law": 75,
-  "top": "🟠 Письма от вашего имени может отправить кто угодно"
+  "top": "⚖️ Не указано, кто продавец"
  },
  "https://zhdanovbooks.pages.dev/": {
   "total": 54,
@@ -21,8 +21,8 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://tours-zarubin.pages.dev/": {
-  "total": 51,
-  "site": 38,
+  "total": 57,
+  "site": 48,
   "geo": 67,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
