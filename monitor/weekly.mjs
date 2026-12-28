@@ -53,13 +53,13 @@ async function look(browser, url) {
       scrollTo(0, 0);
     });
     await page.waitForTimeout(1000);
-    // чужие значки счётчиков (88 на 31) не считаем: их режут блокировщики
+    // чужие значки счётчиков (LiveInternet, Mail, Яндекс) не считаем: их режут блокировщики
     const d = await page.evaluate(() => ({
       title: document.title.trim(),
       empty: document.body.innerText.trim().length < 40,
       noindex: /noindex/i.test(document.querySelector('meta[name=robots]')?.content || ''),
       wide: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-      images: [...document.images].filter((i) => i.complete && !i.naturalWidth && i.getAttribute('src') && i.getBoundingClientRect().width >= (new URL(i.currentSrc || i.src, location).origin === location.origin ? 1 : 100)).map((i) => i.currentSrc || i.src),
+      images: [...document.images].filter((i) => i.complete && !i.naturalWidth && i.getAttribute('src') && i.getBoundingClientRect().width > 0 && !/yadro\.ru|top[^/]*mail\.ru|mc\.yandex/.test(i.src)).map((i) => i.currentSrc || i.src),
       links: [...document.querySelectorAll('a[href]')].map((a) => a.href.split('#')[0]),
     }));
     if (d.title) name = d.title.split(/ [|·—–] /)[0].slice(0, 60);
