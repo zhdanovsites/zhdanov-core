@@ -1,0 +1,22 @@
+name: Просмотры за неделю
+
+on:
+  schedule:
+    - cron: "11 1 * * 1"   # понедельник 09:11 по Перту
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prosmotry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Посчитать и прислать в бот отчётов
+        env:
+          CF_STATS: ${{ secrets.CF_STATS }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+        run: node monitor/prosmotry.mjs
