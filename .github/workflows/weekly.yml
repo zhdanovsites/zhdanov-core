@@ -1,34 +1,29 @@
 name: Еженедельный отчёт по сайтам
 
+# НА ПАУЗЕ с 28.12.2026 по слову Александра: выключен в GitHub (Actions → этот отчёт → Enable workflow включит).
 on:
   schedule:
-    - cron: "23 23 * * 0"   # понедельник 08:23 по Токио
+    - cron: "23 23 * * 0"   # понедельник 07:23 по Перту
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   report:
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
+    runs-on: ubuntu-24.04   # новее Playwright 1.56 не знает
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Проверка и отчёт в Telegram
+      - name: Браузер
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Проверка, в Telegram только поломки
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
-          SITES_WEEKLY: ${{ secrets.SITES_WEEKLY }}
-        run: |
-          cp zhdanovsites/functions/api/tgbot.js /tmp/tgbot.mjs
-          node monitor/weekly.mjs
-      - name: Запомнить оценки для сравнения через неделю
-        run: |
-          git config user.name "zhdanov-weekly"
-          git config user.email "actions@users.noreply.github.com"
-          git add monitor/weekly-last.json
-          git diff --cached --quiet || git commit -m "Еженедельный отчёт: оценки $(date -u +%d.%m)"
-          git push || true
+        run: node monitor/weekly.mjs

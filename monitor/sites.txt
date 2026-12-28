@@ -1,7 +1,4 @@
 # Сайты для проверки доступности (GitHub запускает примерно раз в час). Одна строка: адрес. # в начале: заметка.
-# Тестовый WordPress (Timeweb, пробный период до ~16.11)
-https://cu883590-wordpress-dod73.tw1.ru/
-
 # Сайт студии и концепты
 https://zhdanovsites.com/
 https://zhdanovsites.com/en/
@@ -31,5 +28,4 @@ https://holcim-concept.pages.dev/
 https://omshkola.pages.dev/
 https://navoenko.pages.dev/
 https://matsaberidze.pages.dev/
-https://finbar-new.pages.dev/
 https://zarubin-tours.pages.dev/
