@@ -14,16 +14,16 @@
   "top": "⚖️ Не указано, кто продавец"
  },
  "https://zhdanovbooks.pages.dev/": {
-  "total": 54,
+  "total": 56,
   "site": 50,
-  "geo": 64,
+  "geo": 75,
   "law": 50,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://tours-zarubin.pages.dev/": {
-  "total": 57,
+  "total": 59,
   "site": 48,
-  "geo": 67,
+  "geo": 75,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
@@ -56,8 +56,8 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://vlcode.pages.dev/": {
-  "total": 47,
-  "site": 34,
+  "total": 50,
+  "site": 38,
   "geo": 62,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
@@ -70,31 +70,31 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://belfood.pages.dev/": {
-  "total": 41,
-  "site": 44,
+  "total": 44,
+  "site": 48,
   "geo": 15,
   "law": 75,
   "top": "🔴 Сайт закрыт от поисковиков"
  },
  "https://thefaces.pages.dev/ru/": {
-  "total": 58,
+  "total": 60,
   "site": 46,
-  "geo": 77,
+  "geo": 85,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://imagenetics.pages.dev/ru/": {
   "total": 49,
-  "site": 44,
-  "geo": 77,
+  "site": 40,
+  "geo": 85,
   "law": 25,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://belokurov-coach.pages.dev/": {
-  "total": 49,
-  "site": 40,
-  "geo": 83,
-  "law": 25,
+  "total": 58,
+  "site": 46,
+  "geo": 92,
+  "law": 50,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://seidrma.pages.dev/": {
@@ -105,15 +105,15 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://stickers-ayp.pages.dev/": {
-  "total": 46,
-  "site": 40,
-  "geo": 42,
+  "total": 50,
+  "site": 44,
+  "geo": 50,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://vozduh-cakes.pages.dev/": {
-  "total": 48,
-  "site": 42,
+  "total": 45,
+  "site": 36,
   "geo": 62,
   "law": 50,
   "top": "🔴 Сайт может не открыться у части людей в России"
@@ -126,37 +126,37 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://mo-nast.pages.dev/": {
-  "total": 40,
+  "total": 42,
   "site": 20,
-  "geo": 67,
+  "geo": 75,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://bms7.pages.dev/": {
-  "total": 61,
-  "site": 50,
+  "total": 68,
+  "site": 56,
   "geo": 92,
-  "law": 50,
+  "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://perthbaptist.pages.dev/": {
-  "total": 65,
+  "total": 67,
   "site": 64,
-  "geo": 62,
+  "geo": 69,
   "law": 75,
   "top": "🟠 Не видно отзывов клиентов"
  },
  "https://shelleyhub.pages.dev/": {
-  "total": 83,
+  "total": 85,
   "site": 84,
-  "geo": 85,
+  "geo": 92,
   "law": 75,
   "top": "🟠 Письма от вашего имени может отправить кто угодно"
  },
  "https://bendtech.pages.dev/": {
-  "total": 60,
-  "site": 56,
-  "geo": 62,
+  "total": 65,
+  "site": 60,
+  "geo": 69,
   "law": 75,
   "top": "🟠 Не видно отзывов клиентов"
  },
@@ -170,7 +170,7 @@
  "https://holcim-concept.pages.dev/": {
   "total": 29,
   "site": 30,
-  "geo": 12,
+  "geo": 15,
   "law": 50,
   "top": "🔴 Сайт закрыт от поисковиков"
  },
@@ -182,17 +182,17 @@
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://navoenko.pages.dev/": {
-  "total": 56,
-  "site": 50,
-  "geo": 58,
+  "total": 63,
+  "site": 58,
+  "geo": 67,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://matsaberidze.pages.dev/": {
-  "total": 23,
-  "site": 8,
+  "total": 33,
+  "site": 18,
   "geo": 58,
-  "law": 25,
+  "law": 50,
   "top": "🔴 Сайт может не открыться у части людей в России"
  },
  "https://finbar-new.pages.dev/": {
@@ -203,9 +203,9 @@
   "top": ""
  },
  "https://zarubin-tours.pages.dev/": {
-  "total": 52,
+  "total": 54,
   "site": 44,
-  "geo": 58,
+  "geo": 67,
   "law": 75,
   "top": "🔴 Сайт может не открыться у части людей в России"
  }
