@@ -70,7 +70,9 @@ async function look(browser, url) {
     const links = [...new Set(d.links)].filter((h) => h.startsWith(origin + '/') && !h.includes('/cdn-cgi/')).slice(0, LINKS);
     while (links.length) {
       await Promise.all(links.splice(0, 8).map(async (h) => {
-        const s = await load(h, 'HEAD').then((x) => x.status, () => 0);
+        let s = await load(h, 'HEAD').then((x) => x.status, () => 0);
+        // часть серверов на короткий запрос HEAD врёт 404: переспрашиваем обычным
+        if (s >= 400) s = await load(h).then((x) => x.status, () => 0);
         if (s === 404 || s === 410 || s >= 500) add('link', 'ссылка ведёт в никуда: ' + decodeURI(new URL(h).pathname) + ' (' + s + ')');
       }));
     }
